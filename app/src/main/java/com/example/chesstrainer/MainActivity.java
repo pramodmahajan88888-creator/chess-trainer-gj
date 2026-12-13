@@ -171,7 +171,7 @@ public class MainActivity extends ComponentActivity {
         }
         @android.webkit.JavascriptInterface public void scanQr() {
             runOnUiThread(() -> {
-                if (checkSelfPermission(android.Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) { requestPermissions(new String[]{android.Manifest.permission.CAMERA}, 702); jsEvent("onChessBluetoothStatus", "Allow camera permission, then tap Scan QR again"); return; }
+                if (checkSelfPermission(android.Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) { MainActivity.this.requestPermissions(new String[]{android.Manifest.permission.CAMERA}, 702); jsEvent("onChessBluetoothStatus", "Allow camera permission, then tap Scan QR again"); return; }
                 ScanOptions options = new ScanOptions(); options.setDesiredBarcodeFormats(ScanOptions.QR_CODE); options.setPrompt("Scan your opponent's Chess Trainer QR code"); options.setBeepEnabled(false); options.setOrientationLocked(false); options.setBarcodeImageEnabled(false); qrLauncher.launch(options);
             });
         }
