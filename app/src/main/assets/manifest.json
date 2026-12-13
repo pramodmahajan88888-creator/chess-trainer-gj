@@ -1,0 +1,24 @@
+{
+  "name": "Chess Trainer GJ 1.7 – Offline Academy",
+  "short_name": "Chess Trainer 1.7",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1e8",
+  "theme_color": "#4a7c3a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "description": "Chess Trainer GJ 1.7: offline chess, Stockfish analysis, Bluetooth multiplayer and QR pairing."
+}
